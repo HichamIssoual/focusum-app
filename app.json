@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Focusum",
+    "slug": "focusum",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0f172a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.hichamissoual.focusum"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "scheme": "focusum",
+    "extra": {
+      "eas": {
+        "projectId": "374466fe-69a4-4d79-8d84-5481df64b67d"
+      }
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "owner": "hichamissoual"
+  }
+}
